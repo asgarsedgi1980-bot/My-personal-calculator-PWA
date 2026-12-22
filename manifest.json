@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "ماشین‌حساب علمی و مهندسی",
   "short_name": "ماشین‌حساب",
   "description": "ماشین‌حساب علمی، مهندسی و رسم نمودار تابع",
@@ -9,5 +10,19 @@
   "background_color": "#0b1020",
   "theme_color": "#101827",
   "lang": "fa",
-  "dir": "rtl"
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
